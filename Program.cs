@@ -106,6 +106,9 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
+// Add this comment line (minor change)
+// SmartFinance API - Test branch change
+
 app.UseMiddleware<SmartFinance.API.Middleware.ExceptionHandlingMiddleware>();
 
 if (app.Environment.IsDevelopment())
